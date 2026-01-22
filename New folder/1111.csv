@@ -1,0 +1,7 @@
+username,hash,algorithm,salt,cracked_password,method,time_ms,status
+bob,e10adc3949ba59abbe56e057f20f883e,MD5,,,,296,not cracked (wordlist phase)
+dave,7c4a8d09ca3762af61e59520943dc26494f8941b,SHA-1,,,,414,not cracked (wordlist phase)
+alice,5f4dcc3b5aa765d61d8327deb882cf99,MD5,,password,wordlist,285,cracked
+carol,5baa61e4c9b93f3f0682250b6cf8331b7ee68fd8,SHA-1,,password,wordlist,354,cracked
+eve,8846f7eaee8fb117ad06bdd830b7586c,MD5,,,,551,not cracked (wordlist phase)
+user010,e10adc3949ba59abbe56e057f20f883e,MD5,,,,557,not cracked (wordlist phase)
